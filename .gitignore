@@ -3,3 +3,10 @@ node_modules/
 bower_components/
 components/
 js/analytics.js
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
